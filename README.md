@@ -1,16 +1,58 @@
-## Hi there 👋
+ Hi, I'm Pirathishga Pirabakaran! 👋
 
-<!--
-**08pirathiska/08pirathiska** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Information and Communication Technology Undergraduate
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an ICT undergraduate at **Uva Wellassa University of Sri Lanka, interested in software development, web technologies, and emerging technologies.
+
+I enjoy learning new technical skills, developing practical projects, and improving my problem-solving abilities.
+
+👩‍💻 About Me
+
+- 🎓 ICT Undergraduate at Uva Wellassa University.
+- 🌱 Interested in web development and technology.
+- 💻 Gaining practical experience through university projects.
+- 🤝 Interested in collaborative software development.
+- 🚀 Always learning and improving my technical skills.
+
+ 🛠️ Technologies & Tools
+
+- Programming: PHP, Java
+- Web Development: Laravel, HTML, CSS, JavaScript, Blade
+- Database: MySQL
+- Tools: Git, GitHub, Visual Studio Code
+
+ 📂 Projects
+
+ 🌱 AgroLink – Direct Farmer-to-Market Digital Platform
+
+A university group project designed to connect farmers directly with buyers in Sri Lanka.
+
+My Role: Farmer Module Developer
+
+My Contributions:
+- Farmer Dashboard
+- Harvest Management
+- Incoming Requests
+- Deal Management
+- Earnings Management
+- Notifications and Profile Management
+- Complaint Management
+
+[View AgroLink Repository](https://github.com/08pirathiska/agrolink)
+
+ 📚 Currently Learning
+
+- Improving programming skills
+- Web application development
+- Database management
+- Software development practices
+
+ 📫 Connect With Me
+
+- GitHub: [@08pirathiska](https://github.com/08pirathiska)
+
+---
+
+⭐ Thank you for visiting my profile!
